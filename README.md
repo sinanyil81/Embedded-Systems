@@ -59,14 +59,19 @@ This is the repository for the Embedded Software for the Internet of Things (Int
 - Embedded Software Testing [[Slides]](Slides/Lecture-18.pdf)
 - Invited Lecture: Embedded Systems on FPGA [[Slides]](Slides/Embedded-Systems-on-FPGA.pdf)
 - The Internet of Things [[Slides]](Slides/Lecture-xx.pdf)
-- Introduction to Realtime Concepts and RTOS [[Slides]](Slides/Lecture-xx.pdf)
+- Introduction to Realtime Concepts and RTOS [[Slides]](Slides/Lecture-20.pdf)
+- Efficient Computing [[Slides]](Slides/Lecture-19.pdf)
+
+### Exercises 
+- FreeRTOS Lab [[lab 12]](Labs/lab9-real-time)
+- FreeRTOS Manual [[FreeRTOS Manual]](Labs/lab9-real-time/Mastering_the_FreeRTOS_Real_Time_Kernel-A_Hands-On_Tutorial_Guide.pdf)
+
+## IoT Project Info and Grading
+- Information on the Course Projects [[Slides]](Slides/Project-Info.pdf)
 
 ## From MSP432 to ESP32
 - ESP32 Basics [[Slides]](Slides/MSP432-ESP32.pdf)
 - ESP32 Starter Repository [[Github Link]](https://github.com/janlueken1/ebsys_esp32/tree/main)
-
-## IoT Project Info and Grading
-- Information on the Course Projects [[Slides]](Slides/Project-Info.pdf)
   
 ## Tools & Links & Documents 
 #### Software Development Environment
